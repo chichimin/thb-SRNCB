@@ -1,14 +1,7 @@
 {
  "meta": {
-  "added": 1,
+  "added": 2,
   "history": [
-   {
-    "added": 0,
-    "id": "20261114-1001",
-    "removed": 0,
-    "total": 3,
-    "ts": 1794621710000
-   },
    {
     "added": 0,
     "id": "20261114-1202",
@@ -477,16 +470,24 @@
     "removed": 0,
     "total": 8,
     "ts": 1795925745000
+   },
+   {
+    "added": 2,
+    "id": "20261130-0745",
+    "merged": 1,
+    "removed": 1,
+    "total": 9,
+    "ts": 1795995952000
    }
   ],
-  "lastRunAt": "2026-11-29T12:15:45+08:00",
-  "lastRunId": "20261129-1215",
-  "lastRunTs": 1795925745000,
-  "merged": 0,
-  "removed": 0,
-  "total": 8,
-  "windowEnd": "2026-11-29",
-  "windowStart": "2026-11-15"
+  "lastRunAt": "2026-11-30T07:45:52+08:00",
+  "lastRunId": "20261130-0745",
+  "lastRunTs": 1795995952000,
+  "merged": 1,
+  "removed": 1,
+  "total": 9,
+  "windowEnd": "2026-11-30",
+  "windowStart": "2026-11-16"
  },
  "projects": {
   "items": [
@@ -621,8 +622,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-11-29T12:15:45+08:00",
-  "syncedTs": 1795925745000
+  "syncedAt": "2026-11-30T07:45:52+08:00",
+  "syncedTs": 1795995952000
  },
  "platforms": [
   {
@@ -777,6 +778,23 @@
    "title": "【重複】台灣有新快速公路要來了！全長22.6公里「銜接國道、車程省25分鐘」，完工通車時間曝",
    "url": "https://www.storm.mg/lifestyle/11181770",
    "id": "202a2703d2623a54c8e0"
+  },
+  {
+   "domain": "www.taiwantimes.com.tw",
+   "eventKey": "20261124-宋立彬政見會主張台61銜接國10",
+   "firstSeenRun": "20261130-0745",
+   "firstSeenTs": 1795995952000,
+   "projects": [
+    "pcc32f2d42c"
+   ],
+   "published": "2026-11-24T15:43:00+08:00",
+   "publishedTs": 1795506180000,
+   "reposts": [],
+   "source": "臺灣時報",
+   "summary": "高雄市議員宋立彬於電視政見發表會中主張，台61線南延至高雄後應進一步銜接國道10號，並以父親過去心肌梗塞送醫路程過遠的經歷，說明沿海地區對這條道路的需求。他指出南延可行性評估雖已獲行政院核定，但終點距國10仍有數公里，建議以高架方式串接，以免車流集中於新台17線翠華路；報導未提及公路局或工程期程。",
+   "title": "【新】力爭台61銜接國10 宋立彬電視政見會重提父親心梗送醫往事",
+   "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-content-detail?blogId=blog-c6210096-aa54-4fca-a802-39cabb8d4246&currentCategory=101",
+   "id": "4c07faafe8809170d735"
   },
   {
    "domain": "tw.news.yahoo.com",
@@ -939,120 +957,20 @@
    ],
    "published": "2026-11-29T01:14:00+08:00",
    "publishedTs": 1795886040000,
-   "reposts": [],
-   "source": "聯合新聞網",
-   "summary": "屏東縣長周春米在11月28日九合一選舉中以約10萬票差距順利連任。報導分析其勝選因素時，提到她首任期間積極推動高屏二快、屏南快速公路及高鐵、捷運延伸屏東等交通建設；報導未說明工程進度、期程或主辦機關。",
-   "title": "【新】屏東周春米連任成功 大贏十萬票",
-   "url": "https://udn.com/news/story/124652/9908482",
-   "id": "cf26b72d3653e9a25d38"
-  },
-  {
-   "domain": "www.chinatimes.com",
-   "eventKey": "20261114-高雄市長公辦政見會",
-   "firstSeenRun": "20261119-0813",
-   "firstSeenTs": 1795047234000,
-   "projects": [
-    "p21d9baf164",
-    "p31a5d6408e",
-    "p6cda163a4a",
-    "p6f9b0f4c32",
-    "pd702a801c1",
-    "pc488c59291",
-    "pcc32f2d42c"
-   ],
-   "published": "2026-11-14T15:33:00+08:00",
-   "publishedTs": 1794641580000,
    "reposts": [
     {
-     "foundTs": 1795047234000,
-     "published": "2026-11-14T16:48:00+08:00",
-     "source": "Yahoo奇摩新聞",
-     "title": "政見會端「五區均衡、交通大進擊」亮眼藍圖！柯志恩重磅拋「三問」轟賴瑞隆：高雄拒絕派系復辟",
-     "url": "https://tw.news.yahoo.com/%E6%94%BF%E8%A6%8B%E6%9C%83%E7%AB%AF-%E4%BA%94%E5%8D%80%E5%9D%87%E8%A1%A1-%E4%BA%A4%E9%80%9A%E5%A4%A7%E9%80%B2%E6%93%8A-%E4%BA%AE%E7%9C%BC%E8%97%8D%E5%9C%96-%E6%9F%AF%E5%BF%97%E6%81%A9%E9%87%8D%E7%A3%85%E6%8B%8B-084828808.html"
-    },
-    {
-     "foundTs": 1795047234000,
-     "published": "2026-11-15T05:30:00+08:00",
-     "source": "自由時報電子報",
-     "title": "高雄市長政見會》柯志恩提五區均衡市政藍圖 端政策牛肉",
-     "url": "https://news.ltn.com.tw/news/politics/paper/1778522"
-    },
-    {
-     "foundTs": 1795047234000,
-     "published": "2026-11-15T05:30:00+08:00",
-     "source": "Yahoo奇摩新聞",
-     "title": "高雄市長政見會》柯志恩提五區均衡市政藍圖 端政策牛肉",
-     "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7%E6%94%BF%E8%A6%8B%E6%9C%83-%E6%9F%AF%E5%BF%97%E6%81%A9%E6%8F%90%E4%BA%94%E5%8D%80%E5%9D%87%E8%A1%A1%E5%B8%82%E6%94%BF%E8%97%8D%E5%9C%96-%E7%AB%AF%E6%94%BF%E7%AD%96%E7%89%9B%E8%82%89-213000538.html"
-    },
-    {
-     "foundTs": 1795068869000,
-     "published": "2026-11-14T15:08:00+08:00",
-     "source": "Yahoo奇摩新聞",
-     "title": "高雄市長政見會》賴瑞隆提出「 一機場、三中心」 打造高雄下一個黃金10年",
-     "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7%E6%94%BF%E8%A6%8B%E6%9C%83-%E8%B3%B4%E7%91%9E%E9%9A%86%E6%8F%90%E5%87%BA-%E6%A9%9F%E5%A0%B4-%E4%B8%89%E4%B8%AD%E5%BF%83-%E6%89%93%E9%80%A0%E9%AB%98%E9%9B%84%E4%B8%8B-070809283.html"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T18:03:00+08:00",
-     "source": "中央社",
-     "title": "高雄市長政見會 候選人提委屈補償金、遷移小港機場",
-     "url": "https://www.cna.com.tw/news/aloc/202611140175.aspx"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T19:21:00+08:00",
-     "source": "公視新聞網",
-     "title": "高雄政見會柯志恩提均衡發展 賴瑞隆主張AI帶動傳產發展",
-     "url": "https://news.pts.org.tw/article/835748"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T15:41:00+08:00",
-     "source": "聯合新聞網",
-     "title": "高雄市長政見會 無黨候選人洪方隆籲要正視海平面上升",
-     "url": "https://udn.com/news/story/124652/9878741"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T15:35:00+08:00",
-     "source": "聯合新聞網",
-     "title": "高雄市長政見會賴瑞隆喊敬老卡變至尊卡 加碼點數「讓長者成至尊」",
-     "url": "https://udn.com/news/story/124652/9878732"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T16:12:00+08:00",
-     "source": "Newtalk新聞",
-     "title": "柯志恩政見發表揭市政藍圖 推「五區均衡」與「交通大進擊」",
-     "url": "https://newtalk.tw/news/view/2026-11-14/1071160"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T16:12:00+08:00",
-     "source": "Yahoo奇摩新聞",
-     "title": "柯志恩政見發表揭市政藍圖 推「五區均衡」與「交通大進擊」",
-     "url": "https://tw.news.yahoo.com/%E6%9F%AF%E5%BF%97%E6%81%A9%E6%94%BF%E8%A6%8B%E7%99%BC%E8%A1%A8%E6%8F%AD%E5%B8%82%E6%94%BF%E8%97%8D%E5%9C%96-%E6%8E%A8-%E4%BA%94%E5%8D%80%E5%9D%87%E8%A1%A1-%E8%88%87-%E4%BA%A4%E9%80%9A%E5%A4%A7%E9%80%B2%E6%93%8A-081249143.html"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T17:31:00+08:00",
-     "source": "Yahoo奇摩新聞",
-     "title": "柯志恩拋「24小時大港機場」、喊五區均衡 公辦政見會三問賴瑞隆",
-     "url": "https://tw.news.yahoo.com/%E6%9F%AF%E5%BF%97%E6%81%A9%E6%8B%8B-24%E5%B0%8F%E6%99%82%E5%A4%A7%E6%B8%AF%E6%A9%9F%E5%A0%B4-%E5%96%8A%E4%BA%94%E5%8D%80%E5%9D%87%E8%A1%A1-%E5%85%AC%E8%BE%A6%E6%94%BF%E8%A6%8B%E6%9C%83%E4%B8%89%E5%95%8F%E8%B3%B4%E7%91%9E%E9%9A%86-093157546.html"
-    },
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-14T22:51:00+08:00",
-     "source": "Yahoo奇摩新聞",
-     "title": "柯志恩政見發表會 推「五區均衡」「交通大進擊」「反霸凌辦公室」政見",
-     "url": "https://tw.news.yahoo.com/%E6%9F%AF%E5%BF%97%E6%81%A9%E6%94%BF%E8%A6%8B%E7%99%BC%E8%A1%A8%E6%9C%83-%E6%8E%A8-%E4%BA%94%E5%8D%80%E5%9D%87%E8%A1%A1-%E4%BA%A4%E9%80%9A%E5%A4%A7%E9%80%B2%E6%93%8A-%E5%8F%8D%E9%9C%B8%E5%87%8C%E8%BE%A6%E5%85%AC%E5%AE%A4-145100734.html"
+     "foundTs": 1795995952000,
+     "published": "2026-11-29T02:08:00+08:00",
+     "source": "經濟日報",
+     "title": "（新增）屏東縣長周春米大贏10萬多票 蘇清泉三戰縣長皆敗 藍營人才斷層浮現",
+     "url": "https://money.udn.com/money/story/12622/9908578"
     }
    ],
-   "source": "中時新聞網",
-   "summary": "高雄市長選舉公辦政見發表會14日登場，國民黨候選人柯志恩提出「交通大進擊」構想，除爭取小港機場24小時營運、興建路竹至前鎮雙層快速公路外，也要求國道10號延伸、台39線、台86線、台61線等道路建設如期完工，串成環城快速路網。報導未提及各工程的具體期程或主辦機關。",
-   "title": "柯志恩提交通大升級 爭取24小時機場 路竹至前鎮雙層快速公路",
-   "url": "https://www.chinatimes.com/realtimenews/20261114002143-260407",
-   "id": "e1bdb92964817e5f760d"
+   "source": "聯合新聞網",
+   "summary": "屏東縣長周春米在11月28日九合一選舉中以約10萬票差距順利連任。報導分析其勝選因素時，提到她首任期間積極推動高屏二快、屏南快速公路及高鐵、捷運延伸屏東等交通建設；報導未說明工程進度、期程或主辦機關。",
+   "title": "【重複】屏東周春米連任成功 大贏十萬票",
+   "url": "https://udn.com/news/story/124652/9908482",
+   "id": "cf26b72d3653e9a25d38"
   },
   {
    "domain": "udn.com",
@@ -1164,6 +1082,23 @@
    "title": "【重複】政見會 周春米細數4年成績單 全齡照顧 福利須兼顧財政紀律、年年落實",
    "url": "https://udn.com/news/story/124652/9886132",
    "id": "e30b1a2359049e7b690b"
+  },
+  {
+   "domain": "www.ctee.com.tw",
+   "eventKey": "20261129-賴瑞隆當選高雄市長產業六支箭",
+   "firstSeenRun": "20261130-0745",
+   "firstSeenTs": 1795995952000,
+   "projects": [
+    "p743ef5bb11"
+   ],
+   "published": "2026-11-29T03:00:00+08:00",
+   "publishedTs": 1795892400000,
+   "reposts": [],
+   "source": "工商時報",
+   "summary": "工商時報彙整高雄市長當選人賴瑞隆的產業發展規劃，以推動半導體S廊帶等六大產業方向為核心。交通部分提及將與中央合作推進國道7號、高屏第二快速公路等聯外幹道，並落實捷運黃線等計畫；報導未說明工程期程或主辦機關。",
+   "title": "【新】2026九合一選舉》高雄市市長當選人賴瑞隆 射產業六支箭",
+   "url": "https://www.ctee.com.tw/news/20261129700075-439901",
+   "id": "fe1294b466a1af52892e"
   }
  ]
 }
