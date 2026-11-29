@@ -1,14 +1,7 @@
 {
  "meta": {
-  "added": 0,
+  "added": 1,
   "history": [
-   {
-    "added": 0,
-    "id": "20261114-0802",
-    "removed": 0,
-    "total": 3,
-    "ts": 1794614532000
-   },
    {
     "added": 0,
     "id": "20261114-1001",
@@ -476,16 +469,24 @@
     "removed": 0,
     "total": 7,
     "ts": 1795839377000
+   },
+   {
+    "added": 1,
+    "id": "20261129-1215",
+    "merged": 0,
+    "removed": 0,
+    "total": 8,
+    "ts": 1795925745000
    }
   ],
-  "lastRunAt": "2026-11-28T12:16:17+08:00",
-  "lastRunId": "20261128-1216",
-  "lastRunTs": 1795839377000,
+  "lastRunAt": "2026-11-29T12:15:45+08:00",
+  "lastRunId": "20261129-1215",
+  "lastRunTs": 1795925745000,
   "merged": 0,
   "removed": 0,
-  "total": 7,
-  "windowEnd": "2026-11-28",
-  "windowStart": "2026-11-14"
+  "total": 8,
+  "windowEnd": "2026-11-29",
+  "windowStart": "2026-11-15"
  },
  "projects": {
   "items": [
@@ -620,8 +621,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-11-28T12:16:17+08:00",
-  "syncedTs": 1795839377000
+  "syncedAt": "2026-11-29T12:15:45+08:00",
+  "syncedTs": 1795925745000
  },
  "platforms": [
   {
@@ -927,6 +928,23 @@
    "title": "【重複】交通建設提升屏東發展 陳世凱：斥資7000億「台灣尾變台灣頭」",
    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5649588",
    "id": "bb4db91254d29e62208a"
+  },
+  {
+   "domain": "udn.com",
+   "eventKey": "20261128-周春米當選連任屏東縣長",
+   "firstSeenRun": "20261129-1215",
+   "firstSeenTs": 1795925745000,
+   "projects": [
+    "p743ef5bb11"
+   ],
+   "published": "2026-11-29T01:14:00+08:00",
+   "publishedTs": 1795886040000,
+   "reposts": [],
+   "source": "聯合新聞網",
+   "summary": "屏東縣長周春米在11月28日九合一選舉中以約10萬票差距順利連任。報導分析其勝選因素時，提到她首任期間積極推動高屏二快、屏南快速公路及高鐵、捷運延伸屏東等交通建設；報導未說明工程進度、期程或主辦機關。",
+   "title": "【新】屏東周春米連任成功 大贏十萬票",
+   "url": "https://udn.com/news/story/124652/9908482",
+   "id": "cf26b72d3653e9a25d38"
   },
   {
    "domain": "www.chinatimes.com",
