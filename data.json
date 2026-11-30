@@ -1,14 +1,7 @@
 {
  "meta": {
-  "added": 0,
+  "added": 1,
   "history": [
-   {
-    "added": 1,
-    "id": "20261114-1401",
-    "removed": 0,
-    "total": 4,
-    "ts": 1794636111000
-   },
    {
     "added": 0,
     "id": "20261114-1602",
@@ -479,14 +472,22 @@
     "removed": 0,
     "total": 9,
     "ts": 1796010363000
+   },
+   {
+    "added": 1,
+    "id": "20261130-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796024746000
    }
   ],
-  "lastRunAt": "2026-11-30T11:46:03+08:00",
-  "lastRunId": "20261130-1146",
-  "lastRunTs": 1796010363000,
+  "lastRunAt": "2026-11-30T15:45:46+08:00",
+  "lastRunId": "20261130-1545",
+  "lastRunTs": 1796024746000,
   "merged": 0,
   "removed": 0,
-  "total": 9,
+  "total": 10,
   "windowEnd": "2026-11-30",
   "windowStart": "2026-11-16"
  },
@@ -623,8 +624,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-11-30T11:46:03+08:00",
-  "syncedTs": 1796010363000
+  "syncedAt": "2026-11-30T15:45:46+08:00",
+  "syncedTs": 1796024746000
  },
  "platforms": [
   {
@@ -972,6 +973,24 @@
    "title": "【重複】屏東周春米連任成功 大贏十萬票",
    "url": "https://udn.com/news/story/124652/9908482",
    "id": "cf26b72d3653e9a25d38"
+  },
+  {
+   "domain": "www.storm.mg",
+   "eventKey": "20261128-風傳媒整理台61南延高雄進度",
+   "firstSeenRun": "20261130-1545",
+   "firstSeenTs": 1796024746000,
+   "projects": [
+    "pcc32f2d42c",
+    "p9d72e1615f"
+   ],
+   "published": "2026-11-28T11:39:00+08:00",
+   "publishedTs": 1795837140000,
+   "reposts": [],
+   "source": "風傳媒",
+   "summary": "風傳媒彙整台61線西濱快速公路南延至高雄的最新進度：可行性評估已於4月獲行政院核定，現正進行綜合規劃與環評，路線由台南七股延伸至高雄楠梓約48公里，規劃7處一般交流道及1處系統交流道，並介紹施工中的曾文溪橋。報導指出南延段最快2031年動工、完工可能落在2036年以後，高雄市府提出以高架銜接國道10號及高鐵左營站的構想仍在評估。",
+   "title": "【重複】全台最長快速公路是這1條！新增8處交流道「南延48公里、連接國道景觀大橋」，完工通車時間曝",
+   "url": "https://www.storm.mg/lifestyle/11185831",
+   "id": "d9de18fc1efd479a6501"
   },
   {
    "domain": "udn.com",
