@@ -4,14 +4,6 @@
   "history": [
    {
     "added": 0,
-    "id": "20261114-1626",
-    "merged": 1,
-    "removed": 0,
-    "total": 1,
-    "ts": 1794644815000
-   },
-   {
-    "added": 0,
     "id": "20261114-1628",
     "merged": 1,
     "removed": 0,
@@ -481,12 +473,20 @@
     "removed": 0,
     "total": 10,
     "ts": 1796082369000
+   },
+   {
+    "added": 0,
+    "id": "20261201-1145",
+    "merged": 2,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796096758000
    }
   ],
-  "lastRunAt": "2026-12-01T07:46:09+08:00",
-  "lastRunId": "20261201-0746",
-  "lastRunTs": 1796082369000,
-  "merged": 0,
+  "lastRunAt": "2026-12-01T11:45:58+08:00",
+  "lastRunId": "20261201-1145",
+  "lastRunTs": 1796096758000,
+  "merged": 2,
   "removed": 0,
   "total": 10,
   "windowEnd": "2026-12-01",
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-01T07:46:09+08:00",
-  "syncedTs": 1796082369000
+  "syncedAt": "2026-12-01T11:45:58+08:00",
+  "syncedTs": 1796096758000
  },
  "platforms": [
   {
@@ -967,6 +967,20 @@
      "source": "經濟日報",
      "title": "（新增）屏東縣長周春米大贏10萬多票 蘇清泉三戰縣長皆敗 藍營人才斷層浮現",
      "url": "https://money.udn.com/money/story/12622/9908578"
+    },
+    {
+     "foundTs": 1796096758000,
+     "published": "2026-11-29T17:57:00+08:00",
+     "source": "中時新聞網",
+     "title": "（新增）周春米連任守綠地 藍營蘇清泉PO文透露「交棒給年輕人」",
+     "url": "https://www.chinatimes.com/realtimenews/20261129002607-260407"
+    },
+    {
+     "foundTs": 1796096758000,
+     "published": "2026-11-29T18:02:00+08:00",
+     "source": "Yahoo奇摩新聞",
+     "title": "（新增）周春米連任守綠地 藍營蘇清泉PO文透露「交棒給年輕人」",
+     "url": "https://tw.news.yahoo.com/%E5%91%A8%E6%98%A5%E7%B1%B3%E9%80%A3%E4%BB%BB%E5%AE%88%E7%B6%A0%E5%9C%B0-%E8%97%8D%E7%87%9F%E8%98%87%E6%B8%85%E6%B3%89po%E6%96%87%E9%80%8F%E9%9C%B2-%E4%BA%A4%E6%A3%92%E7%B5%A6%E5%B9%B4%E8%BC%95%E4%BA%BA-100250151.html"
     }
    ],
    "source": "聯合新聞網",
