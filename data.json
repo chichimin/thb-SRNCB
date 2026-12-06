@@ -4,14 +4,6 @@
   "history": [
    {
     "added": 0,
-    "id": "20261115-1206",
-    "merged": 0,
-    "removed": 0,
-    "total": 1,
-    "ts": 1794715560000
-   },
-   {
-    "added": 0,
     "id": "20261115-1414",
     "merged": 0,
     "removed": 0,
@@ -481,16 +473,24 @@
     "removed": 0,
     "total": 8,
     "ts": 1796370378000
+   },
+   {
+    "added": 0,
+    "id": "20261207-0745",
+    "merged": 0,
+    "removed": 1,
+    "total": 7,
+    "ts": 1796600733000
    }
   ],
-  "lastRunAt": "2026-12-04T15:46:18+08:00",
-  "lastRunId": "20261204-1546",
-  "lastRunTs": 1796370378000,
+  "lastRunAt": "2026-12-07T07:45:33+08:00",
+  "lastRunId": "20261207-0745",
+  "lastRunTs": 1796600733000,
   "merged": 0,
-  "removed": 0,
-  "total": 8,
-  "windowEnd": "2026-12-04",
-  "windowStart": "2026-11-20"
+  "removed": 1,
+  "total": 7,
+  "windowEnd": "2026-12-07",
+  "windowStart": "2026-11-23"
  },
  "projects": {
   "items": [
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-04T15:46:18+08:00",
-  "syncedTs": 1796370378000
+  "syncedAt": "2026-12-07T07:45:33+08:00",
+  "syncedTs": 1796600733000
  },
  "platforms": [
   {
@@ -798,32 +798,6 @@
    "title": "【重複】台灣有新快速公路來了！長達22.6公里「連接國道省道、車程省25分鐘」，全面通車時間曝",
    "url": "https://www.storm.mg/lifestyle/11187206",
    "id": "89d559c557481562ee56"
-  },
-  {
-   "domain": "money.udn.com",
-   "eventKey": "20261120-經濟日報六都財經政見賴瑞隆",
-   "firstSeenRun": "20261120-0846",
-   "firstSeenTs": 1795135560000,
-   "projects": [
-    "pfd9619cb4a",
-    "p743ef5bb11"
-   ],
-   "published": "2026-11-20T03:24:00+08:00",
-   "publishedTs": 1795116240000,
-   "reposts": [
-    {
-     "foundTs": 1795160748000,
-     "published": "2026-11-20T03:15:00+08:00",
-     "source": "聯合新聞網",
-     "title": "民進黨5號／賴瑞隆 AI扮靠山 推大南方計畫",
-     "url": "https://udn.com/news/story/124652/9890138"
-    }
-   ],
-   "source": "經濟日報",
-   "summary": "經濟日報整理高雄市長候選人賴瑞隆的財經政見，以AI產業與大南方計畫為核心。交通方面主張推動國道7號及高屏第二快速公路等建設，並加速捷運紅線北延與南延林園；報導未提及工程主辦機關或期程。",
-   "title": "【重複】六都市長財經政見／高雄賴瑞隆：AI 扮靠山 推大南方計畫",
-   "url": "https://money.udn.com/money/story/124921/9890138",
-   "id": "8e814d58af98a2aad122"
   },
   {
    "domain": "udn.com",
