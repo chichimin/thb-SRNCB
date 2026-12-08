@@ -1,15 +1,7 @@
 {
  "meta": {
-  "added": 0,
+  "added": 1,
   "history": [
-   {
-    "added": 0,
-    "id": "20261116-1214",
-    "merged": 0,
-    "removed": 0,
-    "total": 1,
-    "ts": 1794802441000
-   },
    {
     "added": 0,
     "id": "20261116-1414",
@@ -481,14 +473,22 @@
     "removed": 0,
     "total": 6,
     "ts": 1796701527000
+   },
+   {
+    "added": 1,
+    "id": "20261208-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1796715942000
    }
   ],
-  "lastRunAt": "2026-12-08T11:45:27+08:00",
-  "lastRunId": "20261208-1145",
-  "lastRunTs": 1796701527000,
+  "lastRunAt": "2026-12-08T15:45:42+08:00",
+  "lastRunId": "20261208-1545",
+  "lastRunTs": 1796715942000,
   "merged": 0,
   "removed": 0,
-  "total": 6,
+  "total": 7,
   "windowEnd": "2026-12-08",
   "windowStart": "2026-11-24"
  },
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-08T11:45:27+08:00",
-  "syncedTs": 1796701527000
+  "syncedAt": "2026-12-08T15:45:42+08:00",
+  "syncedTs": 1796715942000
  },
  "platforms": [
   {
@@ -823,6 +823,25 @@
    "title": "【重複】台南8年公共工程奪166項大獎 曾文溪橋、安平跨港大橋完工時程曝",
    "url": "https://udn.com/news/story/7326/9915794",
    "id": "b9ebeb598cb5d3b24942"
+  },
+  {
+   "domain": "www.storm.mg",
+   "eventKey": "20261208-風傳媒再整理高屏二快通車時程",
+   "firstSeenRun": "20261208-1545",
+   "firstSeenTs": 1796715942000,
+   "projects": [
+    "p743ef5bb11",
+    "pb1820b4f61",
+    "pfd9619cb4a"
+   ],
+   "published": "2026-12-08T12:03:00+08:00",
+   "publishedTs": 1796702580000,
+   "reposts": [],
+   "source": "風傳媒",
+   "summary": "風傳媒再次依公路局資料整理高屏二快推動現況：全線約22.6公里、總經費約984億元，分7標施作，規劃3處系統交流道與5處地區交流道，目標2033年全線完工。屏東端C1標已於9月28日動土，預定2029年9月完工，通車後由屏東市區前往高鐵左營站約24分鐘可到。",
+   "title": "【新】台灣又有新快速公路來了！全長22.6公里「串聯國道、車程省25分鐘」，最快通車時間曝",
+   "url": "https://www.storm.mg/lifestyle/11188614",
+   "id": "c1a1d61d4ab3475de68f"
   },
   {
    "domain": "udn.com",
