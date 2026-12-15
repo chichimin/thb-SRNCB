@@ -1,855 +1,862 @@
 {
-  "meta": {
+ "meta": {
+  "added": 0,
+  "history": [
+   {
     "added": 0,
-    "history": [
-      {
-        "added": 0,
-        "id": "20261119-1414",
-        "merged": 1,
-        "removed": 0,
-        "total": 6,
-        "ts": 1795068869000
-      },
-      {
-        "added": 0,
-        "id": "20261119-1614",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1795076066000
-      },
-      {
-        "added": 1,
-        "id": "20261120-0846",
-        "merged": 1,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795135560000
-      },
-      {
-        "added": 0,
-        "id": "20261120-1146",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795146369000
-      },
-      {
-        "added": 0,
-        "id": "20261120-1545",
-        "merged": 11,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795160748000
-      },
-      {
-        "added": 0,
-        "id": "20261121-0846",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795221973000
-      },
-      {
-        "added": 0,
-        "id": "20261121-1215",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795234538000
-      },
-      {
-        "added": 0,
-        "id": "20261122-1215",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795320931000
-      },
-      {
-        "added": 0,
-        "id": "20261123-0845",
-        "merged": 0,
-        "removed": 1,
-        "total": 6,
-        "ts": 1795394723000
-      },
-      {
-        "added": 0,
-        "id": "20261123-1146",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1795405567000
-      },
-      {
-        "added": 0,
-        "id": "20261123-1545",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1795419933000
-      },
-      {
-        "added": 1,
-        "id": "20261124-0845",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795481144000
-      },
-      {
-        "added": 0,
-        "id": "20261124-1145",
-        "merged": 2,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795491941000
-      },
-      {
-        "added": 0,
-        "id": "20261124-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795506375000
-      },
-      {
-        "added": 0,
-        "id": "20261125-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795578357000
-      },
-      {
-        "added": 0,
-        "id": "20261125-1545",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795592755000
-      },
-      {
-        "added": 0,
-        "id": "20261126-0745",
-        "merged": 1,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795650338000
-      },
-      {
-        "added": 0,
-        "id": "20261126-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795664731000
-      },
-      {
-        "added": 0,
-        "id": "20261126-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795679182000
-      },
-      {
-        "added": 0,
-        "id": "20261127-0746",
-        "merged": 3,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795736769000
-      },
-      {
-        "added": 0,
-        "id": "20261127-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795751132000
-      },
-      {
-        "added": 0,
-        "id": "20261127-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795765568000
-      },
-      {
-        "added": 0,
-        "id": "20261128-1216",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1795839377000
-      },
-      {
-        "added": 1,
-        "id": "20261129-1215",
-        "merged": 0,
-        "removed": 0,
-        "total": 8,
-        "ts": 1795925745000
-      },
-      {
-        "added": 2,
-        "id": "20261130-0745",
-        "merged": 1,
-        "removed": 1,
-        "total": 9,
-        "ts": 1795995952000
-      },
-      {
-        "added": 0,
-        "id": "20261130-1146",
-        "merged": 0,
-        "removed": 0,
-        "total": 9,
-        "ts": 1796010363000
-      },
-      {
-        "added": 1,
-        "id": "20261130-1545",
-        "merged": 0,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796024746000
-      },
-      {
-        "added": 0,
-        "id": "20261201-0746",
-        "merged": 0,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796082369000
-      },
-      {
-        "added": 0,
-        "id": "20261201-1145",
-        "merged": 2,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796096758000
-      },
-      {
-        "added": 0,
-        "id": "20261201-1545",
-        "merged": 0,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796111157000
-      },
-      {
-        "added": 0,
-        "id": "20261202-0745",
-        "merged": 0,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796168735000
-      },
-      {
-        "added": 0,
-        "id": "20261202-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796183156000
-      },
-      {
-        "added": 0,
-        "id": "20261202-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 10,
-        "ts": 1796197587000
-      },
-      {
-        "added": 1,
-        "id": "20261203-0745",
-        "merged": 0,
-        "removed": 1,
-        "total": 10,
-        "ts": 1796255154000
-      },
-      {
-        "added": 1,
-        "id": "20261203-1146",
-        "merged": 0,
-        "removed": 2,
-        "total": 9,
-        "ts": 1796269568000
-      },
-      {
-        "added": 0,
-        "id": "20261203-1546",
-        "merged": 0,
-        "removed": 1,
-        "total": 8,
-        "ts": 1796283973000
-      },
-      {
-        "added": 0,
-        "id": "20261204-0745",
-        "merged": 0,
-        "removed": 0,
-        "total": 8,
-        "ts": 1796341542000
-      },
-      {
-        "added": 0,
-        "id": "20261204-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 8,
-        "ts": 1796355938000
-      },
-      {
-        "added": 0,
-        "id": "20261204-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 8,
-        "ts": 1796370378000
-      },
-      {
-        "added": 0,
-        "id": "20261207-0745",
-        "merged": 0,
-        "removed": 1,
-        "total": 7,
-        "ts": 1796600733000
-      },
-      {
-        "added": 0,
-        "id": "20261207-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1796615138000
-      },
-      {
-        "added": 0,
-        "id": "20261207-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1796629566000
-      },
-      {
-        "added": 0,
-        "id": "20261208-0745",
-        "merged": 0,
-        "removed": 1,
-        "total": 6,
-        "ts": 1796687130000
-      },
-      {
-        "added": 0,
-        "id": "20261208-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796701527000
-      },
-      {
-        "added": 1,
-        "id": "20261208-1545",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1796715942000
-      },
-      {
-        "added": 0,
-        "id": "20261209-0745",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1796773527000
-      },
-      {
-        "added": 0,
-        "id": "20261209-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 7,
-        "ts": 1796787929000
-      },
-      {
-        "added": 0,
-        "id": "20261209-1545",
-        "merged": 0,
-        "removed": 1,
-        "total": 6,
-        "ts": 1796802329000
-      },
-      {
-        "added": 0,
-        "id": "20261210-0745",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796859928000
-      },
-      {
-        "added": 0,
-        "id": "20261210-1145",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796874329000
-      },
-      {
-        "added": 0,
-        "id": "20261210-1545",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796888729000
-      },
-      {
-        "added": 0,
-        "id": "20261211-0745",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796946333000
-      },
-      {
-        "added": 0,
-        "id": "20261211-1146",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796960792000
-      },
-      {
-        "added": 0,
-        "id": "20261211-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 6,
-        "ts": 1796975186000
-      },
-      {
-        "added": 1,
-        "id": "20261214-0746",
-        "merged": 0,
-        "removed": 3,
-        "total": 4,
-        "ts": 1797205585000
-      },
-      {
-        "added": 0,
-        "id": "20261214-1146",
-        "merged": 0,
-        "removed": 0,
-        "total": 4,
-        "ts": 1797219984000
-      },
-      {
-        "added": 0,
-        "id": "20261214-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 4,
-        "ts": 1797234398000
-      },
-      {
-        "added": 0,
-        "id": "20261215-0746",
-        "merged": 0,
-        "removed": 0,
-        "total": 4,
-        "ts": 1797291987000
-      },
-      {
-        "added": 0,
-        "id": "20261215-1146",
-        "merged": 0,
-        "removed": 0,
-        "total": 4,
-        "ts": 1797306383000
-      },
-      {
-        "added": 0,
-        "id": "20261215-1546",
-        "merged": 0,
-        "removed": 0,
-        "total": 4,
-        "ts": 1797320786000
-      }
-    ],
-    "lastRunAt": "2026-12-15T15:46:26+08:00",
-    "lastRunId": "20261215-1546",
-    "lastRunTs": 1797320786000,
+    "id": "20261119-1614",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1795076066000
+   },
+   {
+    "added": 1,
+    "id": "20261120-0846",
+    "merged": 1,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795135560000
+   },
+   {
+    "added": 0,
+    "id": "20261120-1146",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795146369000
+   },
+   {
+    "added": 0,
+    "id": "20261120-1545",
+    "merged": 11,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795160748000
+   },
+   {
+    "added": 0,
+    "id": "20261121-0846",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795221973000
+   },
+   {
+    "added": 0,
+    "id": "20261121-1215",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795234538000
+   },
+   {
+    "added": 0,
+    "id": "20261122-1215",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795320931000
+   },
+   {
+    "added": 0,
+    "id": "20261123-0845",
+    "merged": 0,
+    "removed": 1,
+    "total": 6,
+    "ts": 1795394723000
+   },
+   {
+    "added": 0,
+    "id": "20261123-1146",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1795405567000
+   },
+   {
+    "added": 0,
+    "id": "20261123-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1795419933000
+   },
+   {
+    "added": 1,
+    "id": "20261124-0845",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795481144000
+   },
+   {
+    "added": 0,
+    "id": "20261124-1145",
+    "merged": 2,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795491941000
+   },
+   {
+    "added": 0,
+    "id": "20261124-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795506375000
+   },
+   {
+    "added": 0,
+    "id": "20261125-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795578357000
+   },
+   {
+    "added": 0,
+    "id": "20261125-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795592755000
+   },
+   {
+    "added": 0,
+    "id": "20261126-0745",
+    "merged": 1,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795650338000
+   },
+   {
+    "added": 0,
+    "id": "20261126-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795664731000
+   },
+   {
+    "added": 0,
+    "id": "20261126-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795679182000
+   },
+   {
+    "added": 0,
+    "id": "20261127-0746",
+    "merged": 3,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795736769000
+   },
+   {
+    "added": 0,
+    "id": "20261127-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795751132000
+   },
+   {
+    "added": 0,
+    "id": "20261127-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795765568000
+   },
+   {
+    "added": 0,
+    "id": "20261128-1216",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1795839377000
+   },
+   {
+    "added": 1,
+    "id": "20261129-1215",
+    "merged": 0,
+    "removed": 0,
+    "total": 8,
+    "ts": 1795925745000
+   },
+   {
+    "added": 2,
+    "id": "20261130-0745",
+    "merged": 1,
+    "removed": 1,
+    "total": 9,
+    "ts": 1795995952000
+   },
+   {
+    "added": 0,
+    "id": "20261130-1146",
+    "merged": 0,
+    "removed": 0,
+    "total": 9,
+    "ts": 1796010363000
+   },
+   {
+    "added": 1,
+    "id": "20261130-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796024746000
+   },
+   {
+    "added": 0,
+    "id": "20261201-0746",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796082369000
+   },
+   {
+    "added": 0,
+    "id": "20261201-1145",
+    "merged": 2,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796096758000
+   },
+   {
+    "added": 0,
+    "id": "20261201-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796111157000
+   },
+   {
+    "added": 0,
+    "id": "20261202-0745",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796168735000
+   },
+   {
+    "added": 0,
+    "id": "20261202-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796183156000
+   },
+   {
+    "added": 0,
+    "id": "20261202-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 10,
+    "ts": 1796197587000
+   },
+   {
+    "added": 1,
+    "id": "20261203-0745",
+    "merged": 0,
+    "removed": 1,
+    "total": 10,
+    "ts": 1796255154000
+   },
+   {
+    "added": 1,
+    "id": "20261203-1146",
+    "merged": 0,
+    "removed": 2,
+    "total": 9,
+    "ts": 1796269568000
+   },
+   {
+    "added": 0,
+    "id": "20261203-1546",
+    "merged": 0,
+    "removed": 1,
+    "total": 8,
+    "ts": 1796283973000
+   },
+   {
+    "added": 0,
+    "id": "20261204-0745",
+    "merged": 0,
+    "removed": 0,
+    "total": 8,
+    "ts": 1796341542000
+   },
+   {
+    "added": 0,
+    "id": "20261204-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 8,
+    "ts": 1796355938000
+   },
+   {
+    "added": 0,
+    "id": "20261204-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 8,
+    "ts": 1796370378000
+   },
+   {
+    "added": 0,
+    "id": "20261207-0745",
+    "merged": 0,
+    "removed": 1,
+    "total": 7,
+    "ts": 1796600733000
+   },
+   {
+    "added": 0,
+    "id": "20261207-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1796615138000
+   },
+   {
+    "added": 0,
+    "id": "20261207-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1796629566000
+   },
+   {
+    "added": 0,
+    "id": "20261208-0745",
+    "merged": 0,
+    "removed": 1,
+    "total": 6,
+    "ts": 1796687130000
+   },
+   {
+    "added": 0,
+    "id": "20261208-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796701527000
+   },
+   {
+    "added": 1,
+    "id": "20261208-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1796715942000
+   },
+   {
+    "added": 0,
+    "id": "20261209-0745",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1796773527000
+   },
+   {
+    "added": 0,
+    "id": "20261209-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 7,
+    "ts": 1796787929000
+   },
+   {
+    "added": 0,
+    "id": "20261209-1545",
+    "merged": 0,
+    "removed": 1,
+    "total": 6,
+    "ts": 1796802329000
+   },
+   {
+    "added": 0,
+    "id": "20261210-0745",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796859928000
+   },
+   {
+    "added": 0,
+    "id": "20261210-1145",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796874329000
+   },
+   {
+    "added": 0,
+    "id": "20261210-1545",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796888729000
+   },
+   {
+    "added": 0,
+    "id": "20261211-0745",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796946333000
+   },
+   {
+    "added": 0,
+    "id": "20261211-1146",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796960792000
+   },
+   {
+    "added": 0,
+    "id": "20261211-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 6,
+    "ts": 1796975186000
+   },
+   {
+    "added": 1,
+    "id": "20261214-0746",
+    "merged": 0,
+    "removed": 3,
+    "total": 4,
+    "ts": 1797205585000
+   },
+   {
+    "added": 0,
+    "id": "20261214-1146",
     "merged": 0,
     "removed": 0,
     "total": 4,
-    "windowEnd": "2026-12-15",
-    "windowStart": "2026-12-01"
-  },
-  "projects": {
-    "items": [
-      {
-        "cls": "nat",
-        "full": "代辦國道3號古坑交流道平面側車道工程",
-        "key": "p123ae523d5",
-        "n": 1,
-        "name": "古坑交流道平面側車道工程",
-        "r": "國3"
-      },
-      {
-        "cls": "",
-        "full": "台17東石南橋線改建工程",
-        "key": "p1501899b84",
-        "n": 2,
-        "name": "東石南橋改建工程",
-        "r": "台17"
-      },
-      {
-        "cls": "",
-        "full": "台61線增設布袋新塭交流道工程",
-        "key": "pf40c9f604e",
-        "n": 3,
-        "name": "增設布袋新塭交流道工程",
-        "r": "台61"
-      },
-      {
-        "cls": "",
-        "full": "西濱快速公路曾文溪橋新建工程",
-        "key": "p9d72e1615f",
-        "n": 4,
-        "name": "曾文溪橋新建工程",
-        "r": "台61"
-      },
-      {
-        "cls": "",
-        "full": "台19甲線47K+350~50K+800(新樁號49K+482~52K+934)拓寬工程",
-        "key": "pfa7101a13d",
-        "n": 5,
-        "name": "47K+350～50K+800 拓寬工程",
-        "r": "台19甲"
-      },
-      {
-        "cls": "",
-        "full": "台27甲線新威大橋延伸至國道10號里港交流道新闢道路六龜至美濃段(14k+121~22k+250)工程",
-        "key": "p6cda163a4a",
-        "n": 6,
-        "name": "新闢道路六龜至美濃段工程",
-        "r": "台27甲"
-      },
-      {
-        "cls": "",
-        "full": "台27甲線新威大橋延伸至國道10號里港交流道新闢道路美濃至里港段(22k+250~32k+110)工程",
-        "key": "p6f9b0f4c32",
-        "n": 7,
-        "name": "新闢道路美濃至里港段工程",
-        "r": "台27甲"
-      },
-      {
-        "cls": "",
-        "full": "台3線406K+830新旗尾橋改建工程",
-        "key": "pe0a67677f5",
-        "n": 8,
-        "name": "新旗尾橋改建工程",
-        "r": "台3"
-      },
-      {
-        "cls": "",
-        "full": "台39線高鐵橋下道路延伸至仁武道路工程(共6標)、優先路段工程",
-        "key": "p21d9baf164",
-        "n": 9,
-        "name": "高鐵橋下道路延伸至仁武（共6標）",
-        "r": "台39"
-      },
-      {
-        "cls": "nat",
-        "full": "高雄-屏東間東西向第2條快速公路C1標18K+660～19K+540新建工程",
-        "key": "pb1820b4f61",
-        "n": 10,
-        "name": "C1標 18K+660～19K+540 新建工程",
-        "r": "高屏2快"
-      },
-      {
-        "cls": "nat",
-        "full": "高雄-屏東間東西向第2條快速公路新建計畫(共7標)",
-        "key": "p743ef5bb11",
-        "n": 11,
-        "name": "新建計畫（共7標）",
-        "r": "高屏2快"
-      },
-      {
-        "cls": "",
-        "full": "台39線（高鐵橋下道路）延伸至仁武道路工程綜合規劃及第一階段環境影響評估委託服務工作",
-        "key": "p31a5d6408e",
-        "n": 12,
-        "name": "延伸至仁武綜合規劃及環評",
-        "r": "台39"
-      },
-      {
-        "cls": "",
-        "full": "台61線南延至高雄地區地區新闢道路工程綜合規劃及環境影響評估委託服務工作",
-        "key": "pcc32f2d42c",
-        "n": 13,
-        "name": "南延至高雄綜合規劃及環評",
-        "r": "台61"
-      },
-      {
-        "cls": "nat",
-        "full": "「高雄－屏東間東西向第2條快速公路新建計畫」",
-        "key": "pfd9619cb4a",
-        "n": 14,
-        "name": "新建計畫",
-        "r": "高屏2快"
-      },
-      {
-        "cls": "",
-        "full": "「台86線跨越台19甲線系統銜接國道3號工程」環境影響評估工作",
-        "key": "pd702a801c1",
-        "n": 15,
-        "name": "跨越台19甲銜接國3環評",
-        "r": "台86"
-      },
-      {
-        "cls": "",
-        "full": "「台86線向東延伸至台3線新闢道路工程」環境影響評估工作",
-        "key": "pc488c59291",
-        "n": 16,
-        "name": "東延至台3線新闢道路環評",
-        "r": "台86"
-      }
-    ],
-    "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
-    "sourceTitle": "新工南-目前進行中工程",
-    "syncedAt": "2026-12-15T15:46:26+08:00",
-    "syncedTs": 1797320786000
-  },
-  "platforms": [
-    {
-      "name": "Yahoo奇摩新聞",
-      "url": "https://tw.news.yahoo.com/",
-      "domain": "tw.news.yahoo.com",
-      "host": "tw.news.yahoo.com"
-    },
-    {
-      "name": "LINE TODAY",
-      "url": "https://today.line.me/tw/",
-      "domain": "today.line.me/tw",
-      "host": "today.line.me"
-    },
-    {
-      "name": "Google 新聞",
-      "url": "https://news.google.com/",
-      "domain": "news.google.com",
-      "host": "news.google.com"
-    },
-    {
-      "name": "ETtoday新聞雲",
-      "url": "https://www.ettoday.net/",
-      "domain": "www.ettoday.net",
-      "host": "www.ettoday.net"
-    },
-    {
-      "name": "風傳媒",
-      "url": "https://www.storm.mg/",
-      "domain": "www.storm.mg",
-      "host": "www.storm.mg"
-    },
-    {
-      "name": "Newtalk新聞",
-      "url": "https://newtalk.tw/",
-      "domain": "newtalk.tw",
-      "host": "newtalk.tw"
-    },
-    {
-      "name": "報導者",
-      "url": "https://www.twreporter.org/",
-      "domain": "www.twreporter.org",
-      "host": "www.twreporter.org"
-    },
-    {
-      "name": "聯合新聞網",
-      "url": "https://udn.com/",
-      "domain": "udn.com",
-      "host": "udn.com"
-    },
-    {
-      "name": "自由時報電子報",
-      "url": "https://news.ltn.com.tw/",
-      "domain": "news.ltn.com.tw",
-      "host": "news.ltn.com.tw"
-    },
-    {
-      "name": "中時新聞網",
-      "url": "https://www.chinatimes.com/",
-      "domain": "www.chinatimes.com",
-      "host": "www.chinatimes.com"
-    },
-    {
-      "name": "公視新聞網",
-      "url": "https://news.pts.org.tw/",
-      "domain": "news.pts.org.tw",
-      "host": "news.pts.org.tw"
-    },
-    {
-      "name": "TVBS新聞網",
-      "url": "https://news.tvbs.com.tw/",
-      "domain": "news.tvbs.com.tw",
-      "host": "news.tvbs.com.tw"
-    },
-    {
-      "name": "三立新聞網",
-      "url": "https://www.setn.com/",
-      "domain": "www.setn.com",
-      "host": "www.setn.com"
-    },
-    {
-      "name": "東森新聞網",
-      "url": "https://news.ebc.net.tw/",
-      "domain": "news.ebc.net.tw",
-      "host": "news.ebc.net.tw"
-    },
-    {
-      "name": "天下雜誌",
-      "url": "https://www.cw.com.tw/",
-      "domain": "www.cw.com.tw",
-      "host": "www.cw.com.tw"
-    },
-    {
-      "name": "商業周刊",
-      "url": "https://www.businessweekly.com.tw/",
-      "domain": "www.businessweekly.com.tw",
-      "host": "www.businessweekly.com.tw"
-    },
-    {
-      "name": "經濟日報",
-      "url": "https://money.udn.com/",
-      "domain": "money.udn.com",
-      "host": "money.udn.com"
-    },
-    {
-      "name": "科技新報",
-      "url": "https://technews.tw/",
-      "domain": "technews.tw",
-      "host": "technews.tw"
-    },
-    {
-      "name": "轉角國際",
-      "url": "https://global.udn.com/",
-      "domain": "global.udn.com",
-      "host": "global.udn.com"
-    },
-    {
-      "name": "中央社",
-      "url": "https://www.cna.com.tw/",
-      "domain": "www.cna.com.tw",
-      "host": "www.cna.com.tw"
-    },
-    {
-      "name": "工商時報",
-      "url": "https://www.ctee.com.tw/",
-      "domain": "www.ctee.com.tw",
-      "host": "www.ctee.com.tw"
-    },
-    {
-      "name": "臺灣時報",
-      "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-home",
-      "domain": "www.taiwantimes.com.tw",
-      "host": "www.taiwantimes.com.tw"
-    }
+    "ts": 1797219984000
+   },
+   {
+    "added": 0,
+    "id": "20261214-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 4,
+    "ts": 1797234398000
+   },
+   {
+    "added": 0,
+    "id": "20261215-0746",
+    "merged": 0,
+    "removed": 0,
+    "total": 4,
+    "ts": 1797291987000
+   },
+   {
+    "added": 0,
+    "id": "20261215-1146",
+    "merged": 0,
+    "removed": 0,
+    "total": 4,
+    "ts": 1797306383000
+   },
+   {
+    "added": 0,
+    "id": "20261215-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 4,
+    "ts": 1797320786000
+   },
+   {
+    "added": 0,
+    "id": "20261216-0746",
+    "merged": 1,
+    "removed": 0,
+    "total": 4,
+    "ts": 1797378384000
+   }
   ],
-  "news": [
+  "lastRunAt": "2026-12-16T07:46:24+08:00",
+  "lastRunId": "20261216-0746",
+  "lastRunTs": 1797378384000,
+  "merged": 1,
+  "removed": 0,
+  "total": 4,
+  "windowEnd": "2026-12-16",
+  "windowStart": "2026-12-02"
+ },
+ "projects": {
+  "items": [
+   {
+    "cls": "nat",
+    "full": "代辦國道3號古坑交流道平面側車道工程",
+    "key": "p123ae523d5",
+    "n": 1,
+    "name": "古坑交流道平面側車道工程",
+    "r": "國3"
+   },
+   {
+    "cls": "",
+    "full": "台17東石南橋線改建工程",
+    "key": "p1501899b84",
+    "n": 2,
+    "name": "東石南橋改建工程",
+    "r": "台17"
+   },
+   {
+    "cls": "",
+    "full": "台61線增設布袋新塭交流道工程",
+    "key": "pf40c9f604e",
+    "n": 3,
+    "name": "增設布袋新塭交流道工程",
+    "r": "台61"
+   },
+   {
+    "cls": "",
+    "full": "西濱快速公路曾文溪橋新建工程",
+    "key": "p9d72e1615f",
+    "n": 4,
+    "name": "曾文溪橋新建工程",
+    "r": "台61"
+   },
+   {
+    "cls": "",
+    "full": "台19甲線47K+350~50K+800(新樁號49K+482~52K+934)拓寬工程",
+    "key": "pfa7101a13d",
+    "n": 5,
+    "name": "47K+350～50K+800 拓寬工程",
+    "r": "台19甲"
+   },
+   {
+    "cls": "",
+    "full": "台27甲線新威大橋延伸至國道10號里港交流道新闢道路六龜至美濃段(14k+121~22k+250)工程",
+    "key": "p6cda163a4a",
+    "n": 6,
+    "name": "新闢道路六龜至美濃段工程",
+    "r": "台27甲"
+   },
+   {
+    "cls": "",
+    "full": "台27甲線新威大橋延伸至國道10號里港交流道新闢道路美濃至里港段(22k+250~32k+110)工程",
+    "key": "p6f9b0f4c32",
+    "n": 7,
+    "name": "新闢道路美濃至里港段工程",
+    "r": "台27甲"
+   },
+   {
+    "cls": "",
+    "full": "台3線406K+830新旗尾橋改建工程",
+    "key": "pe0a67677f5",
+    "n": 8,
+    "name": "新旗尾橋改建工程",
+    "r": "台3"
+   },
+   {
+    "cls": "",
+    "full": "台39線高鐵橋下道路延伸至仁武道路工程(共6標)、優先路段工程",
+    "key": "p21d9baf164",
+    "n": 9,
+    "name": "高鐵橋下道路延伸至仁武（共6標）",
+    "r": "台39"
+   },
+   {
+    "cls": "nat",
+    "full": "高雄-屏東間東西向第2條快速公路C1標18K+660～19K+540新建工程",
+    "key": "pb1820b4f61",
+    "n": 10,
+    "name": "C1標 18K+660～19K+540 新建工程",
+    "r": "高屏2快"
+   },
+   {
+    "cls": "nat",
+    "full": "高雄-屏東間東西向第2條快速公路新建計畫(共7標)",
+    "key": "p743ef5bb11",
+    "n": 11,
+    "name": "新建計畫（共7標）",
+    "r": "高屏2快"
+   },
+   {
+    "cls": "",
+    "full": "台39線（高鐵橋下道路）延伸至仁武道路工程綜合規劃及第一階段環境影響評估委託服務工作",
+    "key": "p31a5d6408e",
+    "n": 12,
+    "name": "延伸至仁武綜合規劃及環評",
+    "r": "台39"
+   },
+   {
+    "cls": "",
+    "full": "台61線南延至高雄地區地區新闢道路工程綜合規劃及環境影響評估委託服務工作",
+    "key": "pcc32f2d42c",
+    "n": 13,
+    "name": "南延至高雄綜合規劃及環評",
+    "r": "台61"
+   },
+   {
+    "cls": "nat",
+    "full": "「高雄－屏東間東西向第2條快速公路新建計畫」",
+    "key": "pfd9619cb4a",
+    "n": 14,
+    "name": "新建計畫",
+    "r": "高屏2快"
+   },
+   {
+    "cls": "",
+    "full": "「台86線跨越台19甲線系統銜接國道3號工程」環境影響評估工作",
+    "key": "pd702a801c1",
+    "n": 15,
+    "name": "跨越台19甲銜接國3環評",
+    "r": "台86"
+   },
+   {
+    "cls": "",
+    "full": "「台86線向東延伸至台3線新闢道路工程」環境影響評估工作",
+    "key": "pc488c59291",
+    "n": 16,
+    "name": "東延至台3線新闢道路環評",
+    "r": "台86"
+   }
+  ],
+  "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
+  "sourceTitle": "新工南-目前進行中工程",
+  "syncedAt": "2026-12-16T07:46:24+08:00",
+  "syncedTs": 1797378384000
+ },
+ "platforms": [
+  {
+   "name": "Yahoo奇摩新聞",
+   "url": "https://tw.news.yahoo.com/",
+   "domain": "tw.news.yahoo.com",
+   "host": "tw.news.yahoo.com"
+  },
+  {
+   "name": "LINE TODAY",
+   "url": "https://today.line.me/tw/",
+   "domain": "today.line.me/tw",
+   "host": "today.line.me"
+  },
+  {
+   "name": "Google 新聞",
+   "url": "https://news.google.com/",
+   "domain": "news.google.com",
+   "host": "news.google.com"
+  },
+  {
+   "name": "ETtoday新聞雲",
+   "url": "https://www.ettoday.net/",
+   "domain": "www.ettoday.net",
+   "host": "www.ettoday.net"
+  },
+  {
+   "name": "風傳媒",
+   "url": "https://www.storm.mg/",
+   "domain": "www.storm.mg",
+   "host": "www.storm.mg"
+  },
+  {
+   "name": "Newtalk新聞",
+   "url": "https://newtalk.tw/",
+   "domain": "newtalk.tw",
+   "host": "newtalk.tw"
+  },
+  {
+   "name": "報導者",
+   "url": "https://www.twreporter.org/",
+   "domain": "www.twreporter.org",
+   "host": "www.twreporter.org"
+  },
+  {
+   "name": "聯合新聞網",
+   "url": "https://udn.com/",
+   "domain": "udn.com",
+   "host": "udn.com"
+  },
+  {
+   "name": "自由時報電子報",
+   "url": "https://news.ltn.com.tw/",
+   "domain": "news.ltn.com.tw",
+   "host": "news.ltn.com.tw"
+  },
+  {
+   "name": "中時新聞網",
+   "url": "https://www.chinatimes.com/",
+   "domain": "www.chinatimes.com",
+   "host": "www.chinatimes.com"
+  },
+  {
+   "name": "公視新聞網",
+   "url": "https://news.pts.org.tw/",
+   "domain": "news.pts.org.tw",
+   "host": "news.pts.org.tw"
+  },
+  {
+   "name": "TVBS新聞網",
+   "url": "https://news.tvbs.com.tw/",
+   "domain": "news.tvbs.com.tw",
+   "host": "news.tvbs.com.tw"
+  },
+  {
+   "name": "三立新聞網",
+   "url": "https://www.setn.com/",
+   "domain": "www.setn.com",
+   "host": "www.setn.com"
+  },
+  {
+   "name": "東森新聞網",
+   "url": "https://news.ebc.net.tw/",
+   "domain": "news.ebc.net.tw",
+   "host": "news.ebc.net.tw"
+  },
+  {
+   "name": "天下雜誌",
+   "url": "https://www.cw.com.tw/",
+   "domain": "www.cw.com.tw",
+   "host": "www.cw.com.tw"
+  },
+  {
+   "name": "商業周刊",
+   "url": "https://www.businessweekly.com.tw/",
+   "domain": "www.businessweekly.com.tw",
+   "host": "www.businessweekly.com.tw"
+  },
+  {
+   "name": "經濟日報",
+   "url": "https://money.udn.com/",
+   "domain": "money.udn.com",
+   "host": "money.udn.com"
+  },
+  {
+   "name": "科技新報",
+   "url": "https://technews.tw/",
+   "domain": "technews.tw",
+   "host": "technews.tw"
+  },
+  {
+   "name": "轉角國際",
+   "url": "https://global.udn.com/",
+   "domain": "global.udn.com",
+   "host": "global.udn.com"
+  },
+  {
+   "name": "中央社",
+   "url": "https://www.cna.com.tw/",
+   "domain": "www.cna.com.tw",
+   "host": "www.cna.com.tw"
+  },
+  {
+   "name": "工商時報",
+   "url": "https://www.ctee.com.tw/",
+   "domain": "www.ctee.com.tw",
+   "host": "www.ctee.com.tw"
+  },
+  {
+   "name": "臺灣時報",
+   "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-home",
+   "domain": "www.taiwantimes.com.tw",
+   "host": "www.taiwantimes.com.tw"
+  }
+ ],
+ "news": [
+  {
+   "domain": "news.ltn.com.tw",
+   "eventKey": "20261213-立院質詢台61南延高雄段優先施工",
+   "firstSeenRun": "20261214-0746",
+   "firstSeenTs": 1797205585000,
+   "projects": [
+    "pcc32f2d42c"
+   ],
+   "published": "2026-12-13T09:33:00+08:00",
+   "publishedTs": 1797125580000,
+   "reposts": [
     {
-      "domain": "news.ltn.com.tw",
-      "eventKey": "20261213-立院質詢台61南延高雄段優先施工",
-      "firstSeenRun": "20261214-0746",
-      "firstSeenTs": 1797205585000,
-      "projects": [
-        "pcc32f2d42c"
-      ],
-      "published": "2026-12-13T09:33:00+08:00",
-      "publishedTs": 1797125580000,
-      "reposts": [
-        {
-          "foundTs": 1797205585000,
-          "published": "2026-12-14T05:30:00+08:00",
-          "source": "自由時報電子報",
-          "title": "台61線南延案 高雄段將優先施工",
-          "url": "https://news.ltn.com.tw/news/Kaohsiung/paper/1782189"
-        }
-      ],
-      "source": "自由時報電子報",
-      "summary": "立委邱志偉於立法院質詢時指出，台61線南延案台南段受濕地保育及路線選擇影響尚未定案，建議改採分段施工、優先推動高雄段並編列專案經費；交通部長陳世凱表態認同分段方向，行政院長卓榮泰要求交通部明年上半年提出綜合規劃報告。南延路線全長約48公里、雙向4車道，規劃7處地區型與1處系統型交流道，經費概估約1199億元。",
-      "title": "【重複】台61線南延高雄 邱志偉爭取高雄段優先施工",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5671279",
-      "id": "52761cb6832e5e8c2943"
+     "foundTs": 1797205585000,
+     "published": "2026-12-14T05:30:00+08:00",
+     "source": "自由時報電子報",
+     "title": "台61線南延案 高雄段將優先施工",
+     "url": "https://news.ltn.com.tw/news/Kaohsiung/paper/1782189"
     },
     {
-      "domain": "www.storm.mg",
-      "eventKey": "20261203-風傳媒整理高屏二快計畫與通車時程",
-      "firstSeenRun": "20261203-1146",
-      "firstSeenTs": 1796269568000,
-      "projects": [
-        "p743ef5bb11",
-        "pb1820b4f61",
-        "pfd9619cb4a"
-      ],
-      "published": "2026-12-03T11:27:00+08:00",
-      "publishedTs": 1796268420000,
-      "reposts": [],
-      "source": "風傳媒",
-      "summary": "風傳媒彙整高屏二快計畫概況：路線全長約22.6公里，由高雄左營經仁武、大樹跨過高屏溪後接上國道3號，總經費約984億元，分7標施作。屏東端C1標長約0.88公里，以高架方式跨越台3線，已於9月28日動土、預定2029年9月完工；全線預估2032至2033年間完成，屏東市區往返高鐵左營站可省下約25分鐘。",
-      "title": "【重複】台灣有新快速公路來了！長達22.6公里「連接國道省道、車程省25分鐘」，全面通車時間曝",
-      "url": "https://www.storm.mg/lifestyle/11187206",
-      "id": "89d559c557481562ee56"
-    },
-    {
-      "domain": "udn.com",
-      "eventKey": "20261202-台南市工務局年終記者會",
-      "firstSeenRun": "20261203-0745",
-      "firstSeenTs": 1796255154000,
-      "projects": [
-        "p9d72e1615f"
-      ],
-      "published": "2026-12-02T15:13:00+08:00",
-      "publishedTs": 1796195580000,
-      "reposts": [
-        {
-          "foundTs": 1796255154000,
-          "published": "2026-12-02T16:39:00+08:00",
-          "source": "經濟日報",
-          "title": "台南8年公共工程奪166項大獎 曾文溪橋、安平跨港大橋完工時程曝",
-          "url": "https://money.udn.com/money/story/7307/9915794"
-        }
-      ],
-      "source": "聯合新聞網",
-      "summary": "台南市工務局在年終記者會上盤點黃偉哲市長任內8年公共工程成果，累計獲得166項獎項，並說明多項重大建設進度。西濱快速公路曾文溪橋總經費約96.27億元、全長3.38公里，11月底進度約65.78%，預計2029年10月完工，屆時台61線南下車流可直接接上台江大道、不必繞經國姓大橋；安平漁港跨港大橋則預計2028年6月完工。",
-      "title": "【重複】台南8年公共工程奪166項大獎 曾文溪橋、安平跨港大橋完工時程曝",
-      "url": "https://udn.com/news/story/7326/9915794",
-      "id": "b9ebeb598cb5d3b24942"
-    },
-    {
-      "domain": "www.storm.mg",
-      "eventKey": "20261208-風傳媒再整理高屏二快通車時程",
-      "firstSeenRun": "20261208-1545",
-      "firstSeenTs": 1796715942000,
-      "projects": [
-        "p743ef5bb11",
-        "pb1820b4f61",
-        "pfd9619cb4a"
-      ],
-      "published": "2026-12-08T12:03:00+08:00",
-      "publishedTs": 1796702580000,
-      "reposts": [],
-      "source": "風傳媒",
-      "summary": "風傳媒再次依公路局資料整理高屏二快推動現況：全線約22.6公里、總經費約984億元，分7標施作，規劃3處系統交流道與5處地區交流道，目標2033年全線完工。屏東端C1標已於9月28日動土，預定2029年9月完工，通車後由屏東市區前往高鐵左營站約24分鐘可到。",
-      "title": "【重複】台灣又有新快速公路來了！全長22.6公里「串聯國道、車程省25分鐘」，最快通車時間曝",
-      "url": "https://www.storm.mg/lifestyle/11188614",
-      "id": "c1a1d61d4ab3475de68f"
+     "foundTs": 1797378384000,
+     "published": "2026-12-15T18:34:00+08:00",
+     "source": "臺灣時報",
+     "title": "（新增）台61線南延高雄，加速推動北高海線發展重要交通建設",
+     "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-content-detail?blogId=blog-2b203f04-6d79-4303-8344-5274468eecaa&currentCategory=101"
     }
-  ]
+   ],
+   "source": "自由時報電子報",
+   "summary": "立委邱志偉於立法院質詢時指出，台61線南延案台南段受濕地保育及路線選擇影響尚未定案，建議改採分段施工、優先推動高雄段並編列專案經費；交通部長陳世凱表態認同分段方向，行政院長卓榮泰要求交通部明年上半年提出綜合規劃報告。南延路線全長約48公里、雙向4車道，規劃7處地區型與1處系統型交流道，經費概估約1199億元。",
+   "title": "【重複】台61線南延高雄 邱志偉爭取高雄段優先施工",
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5671279",
+   "id": "52761cb6832e5e8c2943"
+  },
+  {
+   "domain": "www.storm.mg",
+   "eventKey": "20261203-風傳媒整理高屏二快計畫與通車時程",
+   "firstSeenRun": "20261203-1146",
+   "firstSeenTs": 1796269568000,
+   "projects": [
+    "p743ef5bb11",
+    "pb1820b4f61",
+    "pfd9619cb4a"
+   ],
+   "published": "2026-12-03T11:27:00+08:00",
+   "publishedTs": 1796268420000,
+   "reposts": [],
+   "source": "風傳媒",
+   "summary": "風傳媒彙整高屏二快計畫概況：路線全長約22.6公里，由高雄左營經仁武、大樹跨過高屏溪後接上國道3號，總經費約984億元，分7標施作。屏東端C1標長約0.88公里，以高架方式跨越台3線，已於9月28日動土、預定2029年9月完工；全線預估2032至2033年間完成，屏東市區往返高鐵左營站可省下約25分鐘。",
+   "title": "【重複】台灣有新快速公路來了！長達22.6公里「連接國道省道、車程省25分鐘」，全面通車時間曝",
+   "url": "https://www.storm.mg/lifestyle/11187206",
+   "id": "89d559c557481562ee56"
+  },
+  {
+   "domain": "udn.com",
+   "eventKey": "20261202-台南市工務局年終記者會",
+   "firstSeenRun": "20261203-0745",
+   "firstSeenTs": 1796255154000,
+   "projects": [
+    "p9d72e1615f"
+   ],
+   "published": "2026-12-02T15:13:00+08:00",
+   "publishedTs": 1796195580000,
+   "reposts": [
+    {
+     "foundTs": 1796255154000,
+     "published": "2026-12-02T16:39:00+08:00",
+     "source": "經濟日報",
+     "title": "台南8年公共工程奪166項大獎 曾文溪橋、安平跨港大橋完工時程曝",
+     "url": "https://money.udn.com/money/story/7307/9915794"
+    }
+   ],
+   "source": "聯合新聞網",
+   "summary": "台南市工務局在年終記者會上盤點黃偉哲市長任內8年公共工程成果，累計獲得166項獎項，並說明多項重大建設進度。西濱快速公路曾文溪橋總經費約96.27億元、全長3.38公里，11月底進度約65.78%，預計2029年10月完工，屆時台61線南下車流可直接接上台江大道、不必繞經國姓大橋；安平漁港跨港大橋則預計2028年6月完工。",
+   "title": "【重複】台南8年公共工程奪166項大獎 曾文溪橋、安平跨港大橋完工時程曝",
+   "url": "https://udn.com/news/story/7326/9915794",
+   "id": "b9ebeb598cb5d3b24942"
+  },
+  {
+   "domain": "www.storm.mg",
+   "eventKey": "20261208-風傳媒再整理高屏二快通車時程",
+   "firstSeenRun": "20261208-1545",
+   "firstSeenTs": 1796715942000,
+   "projects": [
+    "p743ef5bb11",
+    "pb1820b4f61",
+    "pfd9619cb4a"
+   ],
+   "published": "2026-12-08T12:03:00+08:00",
+   "publishedTs": 1796702580000,
+   "reposts": [],
+   "source": "風傳媒",
+   "summary": "風傳媒再次依公路局資料整理高屏二快推動現況：全線約22.6公里、總經費約984億元，分7標施作，規劃3處系統交流道與5處地區交流道，目標2033年全線完工。屏東端C1標已於9月28日動土，預定2029年9月完工，通車後由屏東市區前往高鐵左營站約24分鐘可到。",
+   "title": "【重複】台灣又有新快速公路來了！全長22.6公里「串聯國道、車程省25分鐘」，最快通車時間曝",
+   "url": "https://www.storm.mg/lifestyle/11188614",
+   "id": "c1a1d61d4ab3475de68f"
+  }
+ ]
 }
