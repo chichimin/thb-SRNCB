@@ -1,15 +1,7 @@
 {
  "meta": {
-  "added": 0,
+  "added": 1,
   "history": [
-   {
-    "added": 0,
-    "id": "20261119-1614",
-    "merged": 0,
-    "removed": 0,
-    "total": 6,
-    "ts": 1795076066000
-   },
    {
     "added": 1,
     "id": "20261120-0846",
@@ -481,14 +473,22 @@
     "removed": 0,
     "total": 4,
     "ts": 1797378384000
+   },
+   {
+    "added": 1,
+    "id": "20261216-1146",
+    "merged": 0,
+    "removed": 0,
+    "total": 5,
+    "ts": 1797392785000
    }
   ],
-  "lastRunAt": "2026-12-16T07:46:24+08:00",
-  "lastRunId": "20261216-0746",
-  "lastRunTs": 1797378384000,
-  "merged": 1,
+  "lastRunAt": "2026-12-16T11:46:25+08:00",
+  "lastRunId": "20261216-1146",
+  "lastRunTs": 1797392785000,
+  "merged": 0,
   "removed": 0,
-  "total": 4,
+  "total": 5,
   "windowEnd": "2026-12-16",
   "windowStart": "2026-12-02"
  },
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-16T07:46:24+08:00",
-  "syncedTs": 1797378384000
+  "syncedAt": "2026-12-16T11:46:25+08:00",
+  "syncedTs": 1797392785000
  },
  "platforms": [
   {
@@ -765,6 +765,47 @@
  "news": [
   {
    "domain": "news.ltn.com.tw",
+   "eventKey": "20261215-賴瑞隆立委任內最後總質詢",
+   "firstSeenRun": "20261216-1146",
+   "firstSeenTs": 1797392785000,
+   "projects": [
+    "p21d9baf164",
+    "p31a5d6408e",
+    "pcc32f2d42c"
+   ],
+   "published": "2026-12-15T14:47:00+08:00",
+   "publishedTs": 1797317220000,
+   "reposts": [
+    {
+     "foundTs": 1797392785000,
+     "published": "2026-12-15T15:33:00+08:00",
+     "source": "臺灣時報",
+     "title": "接棒高雄市政前最後總質詢賴瑞隆籲修財劃法確保高雄重大建設進度",
+     "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-content-detail?blogId=blog-b85ddeba-112b-4824-9878-daa4ea2363a4&currentCategory=101"
+    },
+    {
+     "foundTs": 1797392785000,
+     "published": "2026-12-15T16:52:00+08:00",
+     "source": "Yahoo奇摩新聞",
+     "title": "高雄拚24小時國際機場！賴瑞隆卸立委前喊明年啟動評估 卓榮泰回應了",
+     "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E6%8B%9A24%E5%B0%8F%E6%99%82%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4-%E8%B3%B4%E7%91%9E%E9%9A%86%E5%8D%B8%E7%AB%8B%E5%A7%94%E5%89%8D%E5%96%8A%E6%98%8E%E5%B9%B4%E5%95%9F%E5%8B%95%E8%A9%95%E4%BC%B0-%E5%8D%93%E6%A6%AE%E6%B3%B0%E5%9B%9E%E6%87%89%E4%BA%86-085254794.html"
+    },
+    {
+     "foundTs": 1797392785000,
+     "published": "2026-12-16T08:00:00+08:00",
+     "source": "風傳媒",
+     "title": "賴瑞隆立委任內最後總質詢！聚焦財劃法、捷運路網與南部24小時國際機場",
+     "url": "https://www.storm.mg/article/11191345"
+    }
+   ],
+   "source": "自由時報電子報",
+   "summary": "即將接任高雄市長的立委賴瑞隆於15日在立法院進行任內最後一次總質詢，除聚焦修正財劃法與爭取啟動南部24小時國際機場可行性評估外，也要求中央加快台39線延伸至仁武、台61線南延串聯台南與高雄，並長期推動台61線延伸至楠梓、左營。交通部長陳世凱回應，台39線延伸案目前正辦理環評，台61線南延的南高路段將優先規劃。",
+   "title": "【新】最後一次總質詢 賴瑞隆：修財劃法、啟動新國際機場可行性評估",
+   "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673391",
+   "id": "25b5a754ee94c1f73f37"
+  },
+  {
+   "domain": "news.ltn.com.tw",
    "eventKey": "20261213-立院質詢台61南延高雄段優先施工",
    "firstSeenRun": "20261214-0746",
    "firstSeenTs": 1797205585000,
@@ -785,7 +826,7 @@
      "foundTs": 1797378384000,
      "published": "2026-12-15T18:34:00+08:00",
      "source": "臺灣時報",
-     "title": "（新增）台61線南延高雄，加速推動北高海線發展重要交通建設",
+     "title": "台61線南延高雄，加速推動北高海線發展重要交通建設",
      "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-content-detail?blogId=blog-2b203f04-6d79-4303-8344-5274468eecaa&currentCategory=101"
     }
    ],
