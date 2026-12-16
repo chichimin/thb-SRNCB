@@ -1,15 +1,7 @@
 {
  "meta": {
-  "added": 1,
+  "added": 0,
   "history": [
-   {
-    "added": 1,
-    "id": "20261120-0846",
-    "merged": 1,
-    "removed": 0,
-    "total": 7,
-    "ts": 1795135560000
-   },
    {
     "added": 0,
     "id": "20261120-1146",
@@ -481,12 +473,20 @@
     "removed": 0,
     "total": 5,
     "ts": 1797392785000
+   },
+   {
+    "added": 0,
+    "id": "20261216-1546",
+    "merged": 1,
+    "removed": 0,
+    "total": 5,
+    "ts": 1797407189000
    }
   ],
-  "lastRunAt": "2026-12-16T11:46:25+08:00",
-  "lastRunId": "20261216-1146",
-  "lastRunTs": 1797392785000,
-  "merged": 0,
+  "lastRunAt": "2026-12-16T15:46:29+08:00",
+  "lastRunId": "20261216-1546",
+  "lastRunTs": 1797407189000,
+  "merged": 1,
   "removed": 0,
   "total": 5,
   "windowEnd": "2026-12-16",
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-16T11:46:25+08:00",
-  "syncedTs": 1797392785000
+  "syncedAt": "2026-12-16T15:46:29+08:00",
+  "syncedTs": 1797407189000
  },
  "platforms": [
   {
@@ -800,7 +800,7 @@
    ],
    "source": "自由時報電子報",
    "summary": "即將接任高雄市長的立委賴瑞隆於15日在立法院進行任內最後一次總質詢，除聚焦修正財劃法與爭取啟動南部24小時國際機場可行性評估外，也要求中央加快台39線延伸至仁武、台61線南延串聯台南與高雄，並長期推動台61線延伸至楠梓、左營。交通部長陳世凱回應，台39線延伸案目前正辦理環評，台61線南延的南高路段將優先規劃。",
-   "title": "【新】最後一次總質詢 賴瑞隆：修財劃法、啟動新國際機場可行性評估",
+   "title": "【重複】最後一次總質詢 賴瑞隆：修財劃法、啟動新國際機場可行性評估",
    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673391",
    "id": "25b5a754ee94c1f73f37"
   },
@@ -828,6 +828,13 @@
      "source": "臺灣時報",
      "title": "台61線南延高雄，加速推動北高海線發展重要交通建設",
      "url": "https://www.taiwantimes.com.tw/app-container/app-content/new/new-content-detail?blogId=blog-2b203f04-6d79-4303-8344-5274468eecaa&currentCategory=101"
+    },
+    {
+     "foundTs": 1797407189000,
+     "published": "2026-12-13T09:33:00+08:00",
+     "source": "自由時報電子報",
+     "title": "台61線南延高雄 邱志偉爭取高雄段優先施工",
+     "url": "https://news.ltn.com.tw/news/Kaohsiung/breakingnews/5671279"
     }
    ],
    "source": "自由時報電子報",
