@@ -4,14 +4,6 @@
   "history": [
    {
     "added": 0,
-    "id": "20261120-1545",
-    "merged": 11,
-    "removed": 0,
-    "total": 7,
-    "ts": 1795160748000
-   },
-   {
-    "added": 0,
     "id": "20261121-0846",
     "merged": 0,
     "removed": 0,
@@ -481,12 +473,20 @@
     "removed": 0,
     "total": 5,
     "ts": 1797464794000
+   },
+   {
+    "added": 0,
+    "id": "20261217-1146",
+    "merged": 1,
+    "removed": 0,
+    "total": 5,
+    "ts": 1797479182000
    }
   ],
-  "lastRunAt": "2026-12-17T07:46:34+08:00",
-  "lastRunId": "20261217-0746",
-  "lastRunTs": 1797464794000,
-  "merged": 0,
+  "lastRunAt": "2026-12-17T11:46:22+08:00",
+  "lastRunId": "20261217-1146",
+  "lastRunTs": 1797479182000,
+  "merged": 1,
   "removed": 0,
   "total": 5,
   "windowEnd": "2026-12-17",
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-17T07:46:34+08:00",
-  "syncedTs": 1797464794000
+  "syncedAt": "2026-12-17T11:46:22+08:00",
+  "syncedTs": 1797479182000
  },
  "platforms": [
   {
@@ -796,6 +796,13 @@
      "source": "風傳媒",
      "title": "賴瑞隆立委任內最後總質詢！聚焦財劃法、捷運路網與南部24小時國際機場",
      "url": "https://www.storm.mg/article/11191345"
+    },
+    {
+     "foundTs": 1797479182000,
+     "published": "2026-12-15T15:26:00+08:00",
+     "source": "Yahoo奇摩新聞",
+     "title": "（新增）賴瑞隆最後總質詢 促修財劃法、力爭高雄24小時國際機場",
+     "url": "https://tw.news.yahoo.com/%E8%B3%B4%E7%91%9E%E9%9A%86%E6%9C%80%E5%BE%8C%E7%B8%BD%E8%B3%AA%E8%A9%A2-%E4%BF%83%E4%BF%AE%E8%B2%A1%E5%8A%83%E6%B3%95-%E5%8A%9B%E7%88%AD%E9%AB%98%E9%9B%8424%E5%B0%8F%E6%99%82%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4-072626067.html"
     }
    ],
    "source": "自由時報電子報",
