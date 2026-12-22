@@ -4,14 +4,6 @@
   "history": [
    {
     "added": 0,
-    "id": "20261125-1545",
-    "merged": 0,
-    "removed": 0,
-    "total": 7,
-    "ts": 1795592755000
-   },
-   {
-    "added": 0,
     "id": "20261126-0745",
     "merged": 1,
     "removed": 0,
@@ -481,16 +473,24 @@
     "removed": 0,
     "total": 3,
     "ts": 1797925599000
+   },
+   {
+    "added": 0,
+    "id": "20261223-0746",
+    "merged": 0,
+    "removed": 0,
+    "total": 3,
+    "ts": 1797983193000
    }
   ],
-  "lastRunAt": "2026-12-22T15:46:39+08:00",
-  "lastRunId": "20261222-1546",
-  "lastRunTs": 1797925599000,
+  "lastRunAt": "2026-12-23T07:46:33+08:00",
+  "lastRunId": "20261223-0746",
+  "lastRunTs": 1797983193000,
   "merged": 0,
   "removed": 0,
   "total": 3,
-  "windowEnd": "2026-12-22",
-  "windowStart": "2026-12-08"
+  "windowEnd": "2026-12-23",
+  "windowStart": "2026-12-09"
  },
  "projects": {
   "items": [
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-22T15:46:39+08:00",
-  "syncedTs": 1797925599000
+  "syncedAt": "2026-12-23T07:46:33+08:00",
+  "syncedTs": 1797983193000
  },
  "platforms": [
   {
