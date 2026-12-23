@@ -1,15 +1,7 @@
 {
  "meta": {
-  "added": 0,
+  "added": 1,
   "history": [
-   {
-    "added": 0,
-    "id": "20261126-1546",
-    "merged": 0,
-    "removed": 0,
-    "total": 7,
-    "ts": 1795679182000
-   },
    {
     "added": 0,
     "id": "20261127-0746",
@@ -481,16 +473,24 @@
     "removed": 1,
     "total": 2,
     "ts": 1798011986000
+   },
+   {
+    "added": 1,
+    "id": "20261224-0746",
+    "merged": 0,
+    "removed": 0,
+    "total": 3,
+    "ts": 1798069589000
    }
   ],
-  "lastRunAt": "2026-12-23T15:46:26+08:00",
-  "lastRunId": "20261223-1546",
-  "lastRunTs": 1798011986000,
+  "lastRunAt": "2026-12-24T07:46:29+08:00",
+  "lastRunId": "20261224-0746",
+  "lastRunTs": 1798069589000,
   "merged": 0,
-  "removed": 1,
-  "total": 2,
-  "windowEnd": "2026-12-23",
-  "windowStart": "2026-12-09"
+  "removed": 0,
+  "total": 3,
+  "windowEnd": "2026-12-24",
+  "windowStart": "2026-12-10"
  },
  "projects": {
   "items": [
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-23T15:46:26+08:00",
-  "syncedTs": 1798011986000
+  "syncedAt": "2026-12-24T07:46:29+08:00",
+  "syncedTs": 1798069589000
  },
  "platforms": [
   {
@@ -763,6 +763,31 @@
   }
  ],
  "news": [
+  {
+   "domain": "udn.com",
+   "eventKey": "20261222-國3古坑系統匝道夜間封閉管制",
+   "firstSeenRun": "20261224-0746",
+   "firstSeenTs": 1798069589000,
+   "projects": [
+    "p123ae523d5"
+   ],
+   "published": "2026-12-22T18:46:00+08:00",
+   "publishedTs": 1797936360000,
+   "reposts": [
+    {
+     "foundTs": 1798069589000,
+     "published": "2026-12-22T18:48:00+08:00",
+     "source": "經濟日報",
+     "title": "國道施工請改道！國3古坑系統南北向銜接台78線匝道28至30日全線封閉",
+     "url": "https://money.udn.com/money/story/122328/9956123"
+    }
+   ],
+   "source": "聯合新聞網",
+   "summary": "新工南分局為辦理古坑交流道平面側車道工程跨越橋的懸臂節塊閉合與工作車退場，將與高公局中區養護工程分局合作，於12月28日至30日每晚10時至隔日清晨6時實施夜間管制，封閉國3古坑系統交流道南、北向銜接台78線西向匝道及台78線西向43K至39K主線。南下車輛可改由古坑交流道經縣道149甲、雲198鄉道、台3線轉台78線，北上車輛則經縣道158甲、台3線改道；遇雨將順延。",
+   "title": "【新】國道施工請改道！國3古坑系統南北向銜接台78線匝道28至30日全線封閉",
+   "url": "https://udn.com/news/story/7266/9956123",
+   "id": "1cbb029152ee894d60ab"
+  },
   {
    "domain": "news.ltn.com.tw",
    "eventKey": "20261215-賴瑞隆立委任內最後總質詢",
