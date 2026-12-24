@@ -1,15 +1,7 @@
 {
  "meta": {
-  "added": 0,
+  "added": 1,
   "history": [
-   {
-    "added": 0,
-    "id": "20261127-1145",
-    "merged": 0,
-    "removed": 0,
-    "total": 7,
-    "ts": 1795751132000
-   },
    {
     "added": 0,
     "id": "20261127-1546",
@@ -481,14 +473,22 @@
     "removed": 0,
     "total": 3,
     "ts": 1798083990000
+   },
+   {
+    "added": 1,
+    "id": "20261224-1546",
+    "merged": 0,
+    "removed": 0,
+    "total": 4,
+    "ts": 1798098390000
    }
   ],
-  "lastRunAt": "2026-12-24T11:46:30+08:00",
-  "lastRunId": "20261224-1146",
-  "lastRunTs": 1798083990000,
+  "lastRunAt": "2026-12-24T15:46:30+08:00",
+  "lastRunId": "20261224-1546",
+  "lastRunTs": 1798098390000,
   "merged": 0,
   "removed": 0,
-  "total": 3,
+  "total": 4,
   "windowEnd": "2026-12-24",
   "windowStart": "2026-12-10"
  },
@@ -625,8 +625,8 @@
   ],
   "sourceFileId": "1nqjHMSk8zmz8-81JQgY0yAzXCTSnIk2IZ51QBJjS1Zo",
   "sourceTitle": "新工南-目前進行中工程",
-  "syncedAt": "2026-12-24T11:46:30+08:00",
-  "syncedTs": 1798083990000
+  "syncedAt": "2026-12-24T15:46:30+08:00",
+  "syncedTs": 1798098390000
  },
  "platforms": [
   {
@@ -874,6 +874,25 @@
    "title": "【重複】台61線南延高雄 邱志偉爭取高雄段優先施工",
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5671279",
    "id": "52761cb6832e5e8c2943"
+  },
+  {
+   "domain": "udn.com",
+   "eventKey": "20261224-雲嘉南行憲元旦連假疏運施工區公布",
+   "firstSeenRun": "20261224-1546",
+   "firstSeenTs": 1798098390000,
+   "projects": [
+    "p1501899b84",
+    "pf40c9f604e",
+    "pfa7101a13d"
+   ],
+   "published": "2026-12-24T09:58:00+08:00",
+   "publishedTs": 1798077480000,
+   "reposts": [],
+   "source": "聯合新聞網",
+   "summary": "雲嘉南區養護工程分局發布行憲紀念日（12月25日至27日）與元旦（1月1日至3日）兩波連假的疏運措施，提醒用路人注意轄區8處施工區，其中包含台17線東石南橋改建、台61線增設布袋新塭交流道及台19甲線關廟段拓寬等新工南辦理中的工程。易壅塞路段為台18線中埔交流道周邊、台86線歸仁至關廟段及仁德系統交流道，建議民眾出門前先查詢即時路況、改行替代道路。",
+   "title": "【新】行憲元旦連假接力登場 雲嘉南縣市3大易塞路段8處施工區公布",
+   "url": "https://udn.com/news/story/7327/9959468",
+   "id": "f33eb55d574d71de4b7d"
   }
  ]
 }
